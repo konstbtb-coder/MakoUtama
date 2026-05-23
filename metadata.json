@@ -1,0 +1,6 @@
+{
+  "name": "Laporan Mako Utama",
+  "description": "Real-time dashboard dan analisis laporan harian Pekerjaan Gedung Mako Utama selama 7 hari terakhir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
